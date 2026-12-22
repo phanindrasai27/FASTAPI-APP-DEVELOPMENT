@@ -1,0 +1,9 @@
+NOTICE
+
+This repository is not entirely original work.
+
+BankNote_Authentication.csv is the UCI Banknote Authentication dataset, redistributed on Kaggle. It is not covered by the MIT license, which applies to the code only.
+
+Nothing in this repository grants a license to third-party material it
+contains or depends on. Where a third party's terms apply, those terms govern
+that material.

@@ -2,7 +2,12 @@ NOTICE
 
 This repository is not entirely original work.
 
-BankNote_Authentication.csv is the UCI Banknote Authentication dataset, redistributed on Kaggle. It is not covered by the MIT license, which applies to the code only.
+BankNote_Authentication.csv is the Banknote Authentication dataset from the UCI
+Machine Learning Repository, by Volker Lohweg, licensed CC BY 4.0, downloaded
+from its Kaggle copy:
+https://www.kaggle.com/ritesaluja/bank-note-authentication-uci-data
+That link is recorded in ModelTraining.ipynb line 25. The MIT license applies
+to the code only, not to that dataset.
 
 Nothing in this repository grants a license to third-party material it
 contains or depends on. Where a third party's terms apply, those terms govern
